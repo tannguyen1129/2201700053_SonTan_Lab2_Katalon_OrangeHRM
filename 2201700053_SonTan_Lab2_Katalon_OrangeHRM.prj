@@ -6,11 +6,12 @@
    <UUID>7485f621-8e15-4cb4-9255-628eeaf6af60</UUID>
    <createdEdition>ENTERPRISE</createdEdition>
    <createdVersion>10.4.3</createdVersion>
-   <freeLicense>false</freeLicense>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
    <modifiedEdition>ENTERPRISE</modifiedEdition>
    <modifiedVersion>10.4.3</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
+   <projectFileLocation>C:\Users\SONTAN\project\2201700053_SonTan_Lab2_Katalon_OrangeHRM\2201700053_SonTan_Lab2_Katalon_OrangeHRM.prj</projectFileLocation>
    <sourceContent>
       <sourceFolderList>
          <sourceFolderConfiguration>
