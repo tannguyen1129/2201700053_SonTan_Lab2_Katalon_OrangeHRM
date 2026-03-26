@@ -23,15 +23,15 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>91f6bd02-d640-41c1-a0b8-90c6792ac79f</webElementGuid>
+      <webElementGuid>b9c7dd76-23c0-4b17-a5e4-015c5db62b0d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>class</name>
       <type>Main</type>
-      <value>oxd-input oxd-input--active</value>
-      <webElementGuid>5f5b029e-6bb2-4d26-ac4d-534cbea0cdfa</webElementGuid>
+      <value>oxd-input oxd-input--focus</value>
+      <webElementGuid>97d67857-3703-48c6-a96d-098a916b2685</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>f80e11c0-d195-4bd6-be8b-691a42251378</webElementGuid>
+      <webElementGuid>db68ffa0-435a-48a3-b613-094c5a77e9d5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>name</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>d90356aa-06ff-4d14-8eb9-65f3aad1fa2d</webElementGuid>
+      <webElementGuid>fa0345a7-5c2d-4a23-a8a0-5cc05cb7b3eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,15 +55,15 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Password</value>
-      <webElementGuid>acd03c20-ad08-4150-8275-18f145bbf620</webElementGuid>
+      <webElementGuid>0d75f18a-2354-4432-9b35-0941558ab434</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>id(&quot;app&quot;)/div[@class=&quot;orangehrm-login-layout&quot;]/div[@class=&quot;orangehrm-login-layout-blob&quot;]/div[@class=&quot;orangehrm-login-container&quot;]/div[@class=&quot;orangehrm-login-slot-wrapper&quot;]/div[@class=&quot;orangehrm-login-slot&quot;]/div[@class=&quot;orangehrm-login-form&quot;]/form[@class=&quot;oxd-form&quot;]/div[@class=&quot;oxd-form-row&quot;]/div[@class=&quot;oxd-input-group oxd-input-field-bottom-space&quot;]/div[2]/input[@class=&quot;oxd-input oxd-input--active&quot;]</value>
-      <webElementGuid>d9be7358-8870-41e6-8966-303f467db15b</webElementGuid>
+      <value>id(&quot;app&quot;)/div[@class=&quot;orangehrm-login-layout&quot;]/div[@class=&quot;orangehrm-login-layout-blob&quot;]/div[@class=&quot;orangehrm-login-container&quot;]/div[@class=&quot;orangehrm-login-slot-wrapper&quot;]/div[@class=&quot;orangehrm-login-slot&quot;]/div[@class=&quot;orangehrm-login-form&quot;]/form[@class=&quot;oxd-form&quot;]/div[@class=&quot;oxd-form-row&quot;]/div[@class=&quot;oxd-input-group oxd-input-field-bottom-space&quot;]/div[2]/input[@class=&quot;oxd-input oxd-input--focus&quot;]</value>
+      <webElementGuid>7e5d5267-adc7-499c-b8f2-5f7253494f5b</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@name='password']</value>
-      <webElementGuid>731a275a-f6f7-4a9b-9401-c51b647f8822</webElementGuid>
+      <webElementGuid>36761cb1-1ae2-4d2b-a8ee-578219a86ab6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[2]/div/div[2]/input</value>
-      <webElementGuid>b18aaf0e-eb07-45a5-ad81-074be9ff5d07</webElementGuid>
+      <webElementGuid>3f0b8e39-d7ad-43f9-9093-6bc446533ceb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div[2]/input</value>
-      <webElementGuid>63ad1cb8-9812-41bf-89e1-257d5b707e6a</webElementGuid>
+      <webElementGuid>a1310e6d-4fec-43ff-b7b2-8862960b01de</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,6 +95,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'password' and @name = 'password' and @placeholder = 'Password']</value>
-      <webElementGuid>fb4d05c4-ab0e-4404-b0e2-e4a1c611f62c</webElementGuid>
+      <webElementGuid>3b4e724e-6aca-4ba3-aa27-a183af2fd3b5</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

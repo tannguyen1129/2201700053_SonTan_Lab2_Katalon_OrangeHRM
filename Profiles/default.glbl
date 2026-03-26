@@ -34,7 +34,7 @@
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
-      <initValue>10</initValue>
+      <initValue>30</initValue>
       <name>waitTimeout</name>
       <protected>false</protected>
       <valueType>NUMBER</valueType>

@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>66a28ac5-5382-418b-9c6d-f0a27c8848d5</webElementGuid>
+      <webElementGuid>8dc2df6e-004e-4092-943c-1aa77998505d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>oxd-input oxd-input--focus</value>
-      <webElementGuid>3da4ef9a-9cab-413c-a414-a9664a106f04</webElementGuid>
+      <webElementGuid>69119875-962f-4852-aa4e-1257082c3f79</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>name</name>
       <type>Main</type>
       <value>username</value>
-      <webElementGuid>f7ad88d4-2baa-4ab8-b944-0df49ac37258</webElementGuid>
+      <webElementGuid>bcff3ac1-34c3-41e8-ab13-4c8a49a16f70</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Username</value>
-      <webElementGuid>9e5e2a77-2430-4f13-8216-67e9dcae02fc</webElementGuid>
+      <webElementGuid>90b54152-7565-4343-ab4e-5004290cc448</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;app&quot;)/div[@class=&quot;orangehrm-login-layout&quot;]/div[@class=&quot;orangehrm-login-layout-blob&quot;]/div[@class=&quot;orangehrm-login-container&quot;]/div[@class=&quot;orangehrm-login-slot-wrapper&quot;]/div[@class=&quot;orangehrm-login-slot&quot;]/div[@class=&quot;orangehrm-login-form&quot;]/form[@class=&quot;oxd-form&quot;]/div[@class=&quot;oxd-form-row&quot;]/div[@class=&quot;oxd-input-group oxd-input-field-bottom-space&quot;]/div[2]/input[@class=&quot;oxd-input oxd-input--focus&quot;]</value>
-      <webElementGuid>269768ed-0f40-433b-80e3-f15799fe18e2</webElementGuid>
+      <webElementGuid>986379fb-cb1a-4918-a339-fde20f116aa5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@name='username']</value>
-      <webElementGuid>4f136d34-5319-4521-8b7e-a3f3ecce2208</webElementGuid>
+      <webElementGuid>e813c6da-9d04-40b8-ade4-5467ce84f2da</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div/div/div[2]/input</value>
-      <webElementGuid>301c76be-19db-4574-a4c5-5bd5f1727515</webElementGuid>
+      <webElementGuid>2a9fb8e8-e368-44e8-ba59-f7cda4859825</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/input</value>
-      <webElementGuid>b4aee05c-847c-4dfe-968a-dd15cb46e981</webElementGuid>
+      <webElementGuid>69267071-3f4d-4b1e-83be-3b2edfabc2cb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +87,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@name = 'username' and @placeholder = 'Username']</value>
-      <webElementGuid>0505e668-6b9e-484c-b771-2fea39c2af84</webElementGuid>
+      <webElementGuid>de48eca9-3162-458c-aeaf-811ced05ba1f</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
